@@ -56,7 +56,7 @@ jobs:
           toolchain: stable
       - name: Install cargo-deny
         if: ${{ hashFiles('**/Cargo.lock') != '' }}
-        uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 # v2
+        uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # v2
         with:
           tool: cargo-deny@0.20.2
       # Lockfiles retain disabled optional backends. Check every resolved
