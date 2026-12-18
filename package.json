@@ -93,9 +93,9 @@
   "packageManager": "pnpm@9.15.9",
   "dependencies": {
     "drizzle-orm": "^0.45.4",
-    "node-sqlite3-wasm": "^0.8.61",
-    "pdfkit": "^0.20.2",
-    "playwright": "1.65.1",
+    "node-sqlite3-wasm": "^0.8.62",
+    "pdfkit": "^0.21.0",
+    "playwright": "1.66.0",
     "tree-sitter": "file:vendor/tree-sitter-0.21.1-node24.tgz",
     "tree-sitter-c": "0.21.4"
   },
